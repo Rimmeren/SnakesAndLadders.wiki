@@ -1,0 +1,1 @@
+In order to make this programming project we have all contributed to making this game. We had some problems getting github to recognize the different contributions in %. We have all made our part of the hand in. We tried to figure out how to fix the problem but with no luck. 
